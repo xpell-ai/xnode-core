@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] — Unreleased candidate
+
+Aligns the platform-neutral Node foundations and their Core dependency with the 2.1.0 train.
+
 ## [2.0.8] — 2026-11-13 (unreleased candidate)
 
 - Compared with public 2.0.7 declarations: _XNUtils extends the public Core _XUtils class rather than a narrow local declaration shim.
